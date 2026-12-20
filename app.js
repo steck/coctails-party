@@ -41,15 +41,22 @@ function gcd(a, b) {
 }
 function recipe(d) {
   const amounts = d.ingredients.map(([ml]) => ml);
-  const unit = amounts.reduce(gcd);
-  const parts = amounts.map((ml) => ml / unit);
+  const unit = amounts.flat().filter(Number.isFinite).reduce(gcd);
+  const parts = amounts.map((ml) =>
+    ml === null
+      ? null
+      : [ml]
+          .flat()
+          .map((n) => n / unit)
+          .join("–"),
+  );
   const mlLabel = lang === "ru" ? "мл" : "ml";
   return `<article><div>${art(d)}<h1>${d.name}</h1><p>${tr(d.description)}</p><b>${tr(["Method", "Метод", "Método"])}</b> · ${tr(d.method)}<br><b>${tr(["Glass", "Бокал", "Copo"])}</b> · ${d.glass}</div>
 <div><h2>${tr(["Ingredients", "Ингредиенты", "Ingredientes"])}</h2>
 <table>
-<caption>${tr(["Ratio", "Пропорции", "Proporção"])} <b>${parts.join(" : ")}</b></caption>
+<caption>${tr(["Ratio", "Пропорции", "Proporção"])} <b>${parts.filter(Boolean).join(" : ")}</b></caption>
 <thead><tr><th>${tr(["Ingredient", "Ингредиент", "Ingrediente"])}</th><th>${tr(["Parts", "Части", "Partes"])}</th><th>${tr(["1 drink", "1 порция", "1 dose"])}</th></tr></thead>
-<tbody>${d.ingredients.map(([ml, label], i) => `<tr><th scope="row">${tr(label)}</th><td>${parts[i]}</td><td>${ml} ${mlLabel}</td></tr>`).join("")}</tbody>
+<tbody>${d.ingredients.map(([ml, label, quantity], i) => `<tr><th scope="row">${tr(label)}</th><td>${parts[i] ?? "—"}</td><td class="${quantity ? "quantity" : ""}">${quantity ? tr(quantity) : [ml].flat().join("–") + " " + mlLabel}</td></tr>`).join("")}</tbody>
 </table>
 <h2>${tr(["How to make it", "Приготовление", "Preparação"])}</h2><ol>${d.steps.map((step) => `<li>${tr(step)}</li>`).join("")}</ol></div></article>`;
 }

@@ -454,3 +454,7 @@ li::marker {
     width: 29mm;
   }
 }
+article td.quantity {
+  white-space: normal;
+  max-width: 7em;
+}
