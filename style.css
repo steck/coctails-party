@@ -370,6 +370,10 @@ li::marker {
     gap: 10px;
     padding: 12px 0;
   }
+  nav a {
+    display: flex;
+    align-items: center;
+  }
   nav a,
   #print {
     min-height: 36px;
