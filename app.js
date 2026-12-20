@@ -19,9 +19,7 @@ const art = (d) =>
         .join(",")})"></div>`
     : "";
 const summary = (d) =>
-  d.ingredients
-    .map(([, label]) => `<span>${tr(label)}</span>`)
-    .join("&nbsp;· ");
+  d.ingredients.map(([, label]) => `<span>${tr(label)}</span>`).join(", ");
 const menu = ["Tonight’s Menu", "Меню на вечер", "Menu da noite"];
 const all = ["All cocktails", "Все коктейли", "Todos os cocktails"];
 function home() {
