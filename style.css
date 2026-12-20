@@ -351,6 +351,24 @@ li::marker {
   margin: 12mm;
 }
 @media print {
+  :root {
+    --ink: #000;
+    --accent: #222;
+    --line: #999;
+  }
+  .card {
+    background: white;
+  }
+  .card i,
+  .card p {
+    color: #111;
+  }
+  .art {
+    mix-blend-mode: normal;
+  }
+  .art img {
+    filter: grayscale(1) contrast(1.08);
+  }
   body {
     width: 100%;
     background: white;
@@ -404,5 +422,3 @@ li::marker {
     width: 29mm;
   }
 }
-
-
