@@ -168,6 +168,7 @@ const drinks = {
   },
   colada: {
     name: "Dark Piña Colada",
+    art: "colada.webp",
     glass: "Hurricane",
     method: [
       "Blend or shake",
@@ -212,6 +213,7 @@ const drinks = {
   },
   paloma: {
     name: "Paloma",
+    art: "paloma.webp",
     glass: "Highball",
     method: build,
     ingredients: [
@@ -247,6 +249,7 @@ const drinks = {
   },
   daiquiri: {
     name: "Dark Rum Daiquiri",
+    art: "daiquiri.webp",
     glass: "Coupe",
     method: shake,
     ingredients: [
@@ -278,6 +281,7 @@ const drinks = {
   },
   "alpine-swift": {
     name: "Alpine Swift",
+    art: "alpine-swift.webp",
     glass: "Coupe",
     method: shake,
     ingredients: [
@@ -296,6 +300,7 @@ const drinks = {
   },
   "frozen-jagerita": {
     name: "Frozen Jagerita",
+    art: "frozen-jagerita.webp",
     glass: "Margarita",
     method: blend,
     ingredients: [
@@ -321,6 +326,7 @@ const drinks = {
   },
   "pink-lady": {
     name: "Pink Lady",
+    art: "pink-lady.webp",
     glass: "Coupe",
     method: shake,
     ingredients: [
@@ -367,6 +373,7 @@ const drinks = {
   },
   "blue-hawaii": {
     name: "Blue Hawaii",
+    art: "blue-hawaii.webp",
     glass: "Hurricane",
     method: shake,
     ingredients: [
@@ -386,6 +393,7 @@ const drinks = {
   },
   "strawberry-daiquiri": {
     name: "Strawberry Daiquiri",
+    art: "strawberry-daiquiri.webp",
     glass: "Margarita",
     method: blend,
     ingredients: [
@@ -425,6 +433,7 @@ const drinks = {
   },
   "electric-lemonade": {
     name: "Electric Lemonade",
+    art: "electric-lemonade.webp",
     glass: "Highball",
     method: shake,
     ingredients: [
@@ -458,6 +467,7 @@ const drinks = {
   },
   "grizzly-bear": {
     name: "Grizzly Bear",
+    art: "grizzly-bear.webp",
     glass: "Old Fashioned",
     method: shake,
     ingredients: [
@@ -475,6 +485,7 @@ const drinks = {
   },
   "pina-colada": {
     name: "Piña Colada",
+    art: "pina-colada.webp",
     glass: "Hurricane",
     method: blend,
     ingredients: [

@@ -458,3 +458,20 @@ article td.quantity {
   white-space: normal;
   max-width: 7em;
 }
+
+.list .art {
+  flex: 0 0 clamp(52px, 10vw, 82px);
+  margin: 0;
+}
+.list a svg {
+  margin-left: auto;
+}
+@media screen and (max-width: 560px) {
+  .list a {
+    gap: 10px;
+    font-size: 14px;
+  }
+  .list h2 {
+    font-size: 22px;
+  }
+}

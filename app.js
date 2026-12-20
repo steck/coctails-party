@@ -32,7 +32,7 @@ function catalogue() {
     .sort((a, b) => drinks[a].name.localeCompare(drinks[b].name))
     .map(
       (id) =>
-        `<a href="#${id}"><div><h2>${drinks[id].name}</h2>${summary(drinks[id])}</div>${arrow}</a>`,
+        `<a href="#${id}">${art(drinks[id])}<div><h2>${drinks[id].name}</h2>${summary(drinks[id])}</div>${arrow}</a>`,
     )
     .join("")}</section>`;
 }
