@@ -36,10 +36,21 @@ function catalogue() {
     )
     .join("")}</section>`;
 }
+function gcd(a, b) {
+  return b ? gcd(b, a % b) : a;
+}
 function recipe(d) {
+  const amounts = d.ingredients.map(([ml]) => ml);
+  const unit = amounts.reduce(gcd);
+  const parts = amounts.map((ml) => ml / unit);
+  const mlLabel = lang === "ru" ? "мл" : "ml";
   return `<article><div>${art(d)}<h1>${d.name}</h1><p>${tr(d.description)}</p><b>${tr(["Method", "Метод", "Método"])}</b> · ${tr(d.method)}<br><b>${tr(["Glass", "Бокал", "Copo"])}</b> · ${d.glass}</div>
 <div><h2>${tr(["Ingredients", "Ингредиенты", "Ingredientes"])}</h2>
-${d.ingredients.map(([ml, label]) => `<div class="measure">${tr(label)}<b>${ml} ${lang === "ru" ? "мл" : "ml"}</b></div>`).join("")}
+<table>
+<caption>${tr(["Ratio", "Пропорции", "Proporção"])} <b>${parts.join(" : ")}</b></caption>
+<thead><tr><th>${tr(["Ingredient", "Ингредиент", "Ingrediente"])}</th><th>${tr(["Parts", "Части", "Partes"])}</th><th>${tr(["1 drink", "1 порция", "1 dose"])}</th></tr></thead>
+<tbody>${d.ingredients.map(([ml, label], i) => `<tr><th scope="row">${tr(label)}</th><td>${parts[i]}</td><td>${ml} ${mlLabel}</td></tr>`).join("")}</tbody>
+</table>
 <h2>${tr(["How to make it", "Приготовление", "Preparação"])}</h2><ol>${d.steps.map((step) => `<li>${tr(step)}</li>`).join("")}</ol></div></article>`;
 }
 function render() {
