@@ -25,7 +25,7 @@ const strain = [
 const drinks = {
   "mai-tai": {
     name: "Mai Tai",
-    art: "0 0",
+    art: "mai-tai.webp",
     glass: "Old Fashioned",
     method: shake,
     ingredients: [
@@ -62,7 +62,7 @@ const drinks = {
   },
   margarita: {
     name: "Margarita",
-    art: "100% 0",
+    art: "margarita.webp",
     glass: "Margarita / Coupe",
     method: shake,
     ingredients: [
@@ -79,7 +79,7 @@ const drinks = {
   },
   stormy: {
     name: "Dark ’n’ Stormy",
-    art: "0 100%",
+    art: "stormy.webp",
     glass: "Highball",
     method: build,
     ingredients: [
@@ -112,7 +112,7 @@ const drinks = {
   },
   sidecar: {
     name: "Rum Sidecar",
-    art: "100% 100%",
+    art: "sidecar.webp",
     glass: "Coupe / Martini",
     method: shake,
     ingredients: [

@@ -148,7 +148,7 @@ h2 {
 }
 .art img {
   display: block;
-  width: 200%;
+  width: 100%;
 }
 i {
   font:
@@ -370,6 +370,7 @@ li::marker {
   .cards {
     grid-template-columns: repeat(2, 1fr);
     gap: 4mm;
+    padding-inline: 1mm;
   }
   .card {
     height: 96mm;

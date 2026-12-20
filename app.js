@@ -12,12 +12,7 @@ const arrow = icon("M3 12h17m-6-6 6 6-6 6");
 const printer = icon("M6 8V3h12v5M6 17H3V8h18v9h-3M6 13h12v8H6zM17 10.5h1");
 const logo = icon("M2 5h20L12 15zM12 15v7m-5 0h10M6 9h12M16 9l5-8");
 const art = (d) =>
-  d.art
-    ? `<div class="art"><img src="drinks.webp" alt="" style="transform:translate(${d.art
-        .split(" ")
-        .map((x) => (x === "0" ? "0" : "-50%"))
-        .join(",")})"></div>`
-    : "";
+  d.art ? `<div class="art"><img src="${d.art}" alt=""></div>` : "";
 const summary = (d) =>
   d.ingredients.map(([, label]) => `<span>${tr(label)}</span>`).join(", ");
 const menu = ["Tonight’s Menu", "Меню на вечер", "Menu da noite"];
