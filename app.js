@@ -51,7 +51,7 @@ function recipe(d) {
           .join("–"),
   );
   const mlLabel = lang === "ru" ? "мл" : "ml";
-  return `<article><div>${art(d)}<h1>${d.name}</h1><p>${tr(d.description)}</p><b>${tr(["Method", "Метод", "Método"])}</b> · ${tr(d.method)}<br><b>${tr(["Glass", "Бокал", "Copo"])}</b> · ${d.glass}</div>
+  return `<article><div>${art(d)}<h1>${d.name}</h1><p>${tr(d.description)}</p><b>${tr(["Method", "Метод", "Método"])}</b> · ${tr(d.method)}<br><b>${tr(["Glass", "Бокал", "Copo"])}</b> · ${tr(d.glass)}</div>
 <div><h2>${tr(["Ingredients", "Ингредиенты", "Ingredientes"])}</h2>
 <table>
 <caption>${tr(["Ratio", "Пропорции", "Proporção"])} <b>${parts.filter(Boolean).join(" : ")}</b></caption>

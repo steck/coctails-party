@@ -54,6 +54,45 @@ const overIce = [
 // A null measure uses the translated quantity in column three.
 
 const drinks = {
+  "aperol-spritz": {
+    name: "Aperol Spritz",
+    art: "aperol-spritz.webp",
+    glass: ["Large wine glass", "Большой винный бокал", "Copo de vinho grande"],
+    method: build,
+    ingredients: [
+      [90, "Prosecco DOC"],
+      [60, "Aperol"],
+      [30, ["Soda water", "Содовая", "Água com gás"]],
+      [
+        null,
+        ["Orange", "Апельсин", "Laranja"],
+        ["1 slice", "1 ломтик", "1 rodela"],
+      ],
+    ],
+    description: [
+      "A sparkling Italian aperitif with bittersweet orange and a hint of herbs.",
+      "Игристый итальянский аперитив с апельсиновой горчинкой и тонкими нотами трав.",
+      "Um aperitivo italiano efervescente com notas de laranja amarga e um toque de ervas.",
+    ],
+    steps: [
+      iceGlass,
+      [
+        "Pour in the chilled Prosecco, then add the Aperol.",
+        "Влейте охлаждённое просекко, затем добавьте апероль.",
+        "Deite o prosecco fresco e, em seguida, o Aperol.",
+      ],
+      [
+        "Top with soda water and stir gently.",
+        "Долейте содовую и осторожно перемешайте.",
+        "Complete com água com gás e mexa suavemente.",
+      ],
+      [
+        "Garnish with a slice of orange.",
+        "Украсьте ломтиком апельсина.",
+        "Decore com uma rodela de laranja.",
+      ],
+    ],
+  },
   "mai-tai": {
     name: "Mai Tai",
     art: "mai-tai.webp",
